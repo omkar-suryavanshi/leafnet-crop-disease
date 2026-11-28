@@ -1,0 +1,36 @@
+{
+  "linear_probe": {
+    "best_val_acc": 0.8796992481203008,
+    "test_acc": 0.8125,
+    "train_seconds": 226.84210562705994,
+    "trainable_params": 3843
+  },
+  "fine_tune": {
+    "best_val_acc": 0.9849624060150376,
+    "test_acc": 0.9765625,
+    "train_seconds": 370.58499240875244,
+    "trainable_params": 4011391,
+    "per_class": {
+      "angular_leaf_spot": {
+        "precision": 0.9761904761904762,
+        "recall": 0.9534883720930233,
+        "f1-score": 0.9647058823529412,
+        "support": 43.0
+      },
+      "bean_rust": {
+        "precision": 0.9545454545454546,
+        "recall": 0.9767441860465116,
+        "f1-score": 0.9655172413793104,
+        "support": 43.0
+      },
+      "healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 42.0
+      }
+    },
+    "cpu_ms_per_image": 56.81207599933259,
+    "model_mb": 16.344715
+  }
+}

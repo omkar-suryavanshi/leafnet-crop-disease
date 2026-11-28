@@ -1,0 +1,8 @@
+torch>=2.3
+torchvision>=0.18
+datasets>=2.19
+gradio>=4.40
+scikit-learn>=1.4
+matplotlib>=3.8
+numpy
+pillow
